@@ -1,4 +1,5 @@
-# Hangman — Java Capstone Project
+# hangman-2026
+i revisited the same hangman problem with new knowledge
 
 A capstone projecy along the of revisting the basics of java with the help of the Java Development Bootcamp by Rayan Slim 
 
